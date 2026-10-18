@@ -4,7 +4,7 @@ import { siteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "The terms that govern the use of SOMA (Check Soma), the offline-first school management app for schools, teachers, parents and students.",
+    "The terms that govern the use of Soma, the offline-first school management app for schools, teachers, parents and students.",
   alternates: {
     canonical: `${siteUrl}/terms`,
     languages: {

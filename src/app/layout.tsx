@@ -22,7 +22,7 @@ const caveat = Caveat({
 
 export const metadata: Metadata = {
   title: {
-    default: "Check Soma | Free Offline School Management App Nigeria",
+    default: "Soma | Free Offline School Management App Nigeria",
     template: "%s | Soma",
   },
   description:
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     locale: "en_NG",
     url: siteUrl,
     siteName: "Soma",
-    title: "Check Soma | Free Offline School Management App Nigeria",
+    title: "Soma | Free Offline School Management App Nigeria",
     description:
       "A free, offline-first school management app for Nigerian schools. Take attendance, record results and collect fees with or without internet. Install it on any device.",
     images: [
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Check Soma | Free Offline School Management App Nigeria",
+    title: "Soma | Free Offline School Management App Nigeria",
     description:
       "A free, offline-first school management app. Attendance, results and fees that work when the internet does not.",
     images: ["/somaBg.png"],

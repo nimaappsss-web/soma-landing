@@ -4,7 +4,7 @@ import { siteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How SOMA (Check Soma) collects, uses and protects data for schools, teachers, parents and students. Read our privacy policy.",
+    "How Soma collects, uses and protects data for schools, teachers, parents and students. Read our privacy policy.",
   alternates: {
     canonical: `${siteUrl}/privacy`,
     languages: {
