@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "SOMA is a free school management app built for Nigerian schools. Take attendance, record results and collect fees with or without internet, then sync across every device your team signs in on. Free for schools with 50 students or fewer.",
   keywords: [
     "Soma",
-    "Check Soma",
+    "Checksoma",
     "checksoma",
     "checksoma.com",
     "Soma school management app",
@@ -111,12 +111,22 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "Soma",
-    alternateName: ["Check Soma", "SOMA", "CheckSoma", "checksoma", "Soma EduTech"],
+    alternateName: ["Checksoma", "SOMA", "checksoma", "Soma EduTech"],
     applicationCategory: "EducationalApplication",
     operatingSystem: "Web, Android, iOS",
     description:
       "A free school management app for Nigerian schools. Records attendance, results and fees, and keeps working when the internet goes down.",
     url: siteUrl,
+    areaServed: {
+      "@type": "Country",
+      name: "Nigeria",
+    },
+    audience: {
+      "@type": "EducationalAudience",
+      educationalRole: "administrator",
+    },
+    keywords:
+      "school management app Nigeria, school management app in Nigeria, offline school management app, school attendance app Nigeria",
     offers: {
       "@type": "Offer",
       price: "0",
@@ -146,7 +156,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Soma",
-    alternateName: ["Check Soma", "CheckSoma"],
+    alternateName: ["Checksoma"],
     url: siteUrl,
     logo: `${siteUrl}/favicon.svg`,
     description:
@@ -162,7 +172,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Soma",
-    alternateName: ["Check Soma", "SOMA", "CheckSoma", "checksoma", "Soma EduTech"],
+    alternateName: ["Checksoma", "SOMA", "checksoma", "Soma EduTech"],
     url: siteUrl,
     description:
       "Nigeria's leading edu tech platform, a free offline-first school management app for schools across Nigeria and the world.",
@@ -188,15 +198,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </Script>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd).replace(/</g, "\\u003c") }}
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd).replace(/</g, "\\u003c") }}
         />
       </head>
       <body className="min-h-full flex flex-col font-sans">

@@ -11,9 +11,52 @@ import { SixthSection } from "@/features/landing/components/SixthSection";
 import { SeventhSection } from "@/features/landing/components/SeventhSection";
 import { Footer } from "@/features/landing/components/Footer";
 
+const homeFaqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "What is SOMA?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "SOMA (also known as Checksoma, at checksoma.com) is a free, offline-first school management app that brings attendance, results, fees, and announcements into one place. It works with or without internet. Everything saves on your device and syncs when you reconnect.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Does SOMA really work offline?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. Every feature works without internet, including attendance, results, fees and lesson notes. Data saves locally on your device and syncs automatically in the background when you reconnect. No data is ever lost.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Is SOMA a free school management app?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "SOMA is free for schools with 50 students or fewer. Larger schools pay a simple per-student fee per term, with no upfront cost and no long-term contract.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Who is SOMA for?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "SOMA is built for school principals and administrators, teachers, and parents. Principals get a full overview of attendance, results, and fees. Teachers mark attendance and record scores. Parents follow their child's progress and get notified about attendance.",
+      },
+    },
+  ],
+};
+
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqJsonLd).replace(/</g, "\\u003c") }}
+      />
       <ScrollTracker />
       <div id="home" className="h-screen h-screen-adaptive min-h-[700px] p-[10px]">
         <div className="relative h-full min-h-[680px] bg-soma-black rounded-[30px] overflow-hidden flex flex-col">
@@ -34,7 +77,7 @@ export default function Home() {
               phone or laptop, sync across devices. Free for schools under 50 students.
             </p>
             <p className="mt-4 text-[12px] md:text-[13px] text-white/40 text-center bg-soma-black md:bg-transparent rounded-[16px] px-4 py-3 md:p-0 relative z-10">
-              SOMA, also known as Check Soma (checksoma.com), is a free edu tech app
+              SOMA, also known as Checksoma (checksoma.com), is a free edu tech app
               built for Nigerian schools and schools worldwide.
             </p>
 

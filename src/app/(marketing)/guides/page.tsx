@@ -39,6 +39,13 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    href: "/guides/school-management-app-nigeria",
+    title: "School Management App in Nigeria: The Complete Guide for Schools",
+    excerpt:
+      "What a school management app should do, why offline access matters for Nigerian schools, and how to choose one your teachers will actually use.",
+    date: "2026-12-16",
+  },
+  {
     href: "/guides/offline-school-management-app-nigeria",
     title: "Offline School Management App in Nigeria: How SOMA Works Without Internet",
     excerpt:
